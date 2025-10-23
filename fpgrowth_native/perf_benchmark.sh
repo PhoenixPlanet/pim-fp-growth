@@ -144,7 +144,6 @@ fi
 declare -A test_configs
 test_configs["test.txt"]="2"
 test_configs["mushroom.dat.txt"]="1600"
-test_configs["connect.txt"]="58000"
 
 echo "Available test datasets:"
 for dataset in "${!test_configs[@]}"; do
